@@ -1,1 +1,1 @@
-﻿# Space-Escape-Runner
+**Space Escape Runner** is a 2D arcade-style mobile game built with React Native and Expo, where you dodge falling asteroids with a spaceship you control using left/right buttons. It features animated visuals, a live score counter, and a persistent high score saved locally on the device via AsyncStorage.﻿# Space-Escape-Runner
