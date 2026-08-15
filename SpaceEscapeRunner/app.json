@@ -19,12 +19,17 @@
       "package": "com.jeevanhs821.SpaceEscapeRunner"
     },
     "web": {
+      "output": "static",
       "favicon": "./assets/favicon.png"
     },
     "extra": {
       "eas": {
         "projectId": "2cf029a0-c9d4-47ab-b3c9-17a4f419716f"
       }
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
   }
 }
